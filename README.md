@@ -1,59 +1,50 @@
-# Train Fare Buddy
+🚆 Train Fare Buddy
+Train Fare Buddy is a modern web application that helps users calculate train fares for Indian Railways — with bilingual (e.g., English + Hindi) support and an intuitive UI built using React and TypeScript. It’s designed to be easy to use, responsive, and deployable on popular hosting platforms like Vercel or Netlify.
 
-## Project info
+🚀 About
+Train Fare Buddy is a client-side web application built with modern tools and frameworks that allows users to:
 
-A modern web application for managing train fares and bookings.
+Calculate train fares for selected routes.
+Enjoy bilingual support for wider accessibility.
+Explore interactive components powered by React.
+Built with performance and usability in mind, Train Fare Buddy is ideal for daily commuters, travelers, and anyone who needs quick fare estimates without relying on external apps.
 
-## How can I edit this code?
+🧠 Features
+✔️ User-friendly interface built using React + TypeScript.
+✔️ Bilingual support for accessibility and localization.
+✔️ Responsive design powered by Tailwind CSS.
+✔️ Easy fare calculation for Indian Railways.
+✔️ Zero backend dependencies – runs entirely on the client.
 
-There are several ways of editing your application.
+| Category           | Technology         |
+| ------------------ | ------------------ |
+| 🧠 Framework       | React + TypeScript |
+| 🎨 UI              | Tailwind CSS       |
+| ⚡ Build Tool       | Vite              |
+| 📦 Package Manager | npm / bun          |
+| 📑 UI Components   | shadcn-ui          |
+Built using modern frontend tooling for performance and developer experience.
 
-**Use your preferred IDE**
+🏁 Getting Started
+Prerequisites
+Make sure you have Node.js installed (v16+ recommended).
 
-You can clone this repo and push changes using your preferred IDE.
+Clone the Repository
+git clone https://github.com/sushantmishra9555/train-fare-buddy.git
+cd train-fare-buddy
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Install Dependencies
+npm install
+# or
+bun install
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Run the Development Server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+🧪 Development
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-You can deploy this project using various hosting platforms like Vercel, Netlify, or GitHub Pages.
+Train Fare Buddy is structured to support rapid iteration. You can:
+Edit components inside src/ (React + TypeScript)
+Update styles via Tailwind configuration
+Commit your changes with clear commit messages
+Use a code editor like VS Code for best DX with TypeScript intellisense.
